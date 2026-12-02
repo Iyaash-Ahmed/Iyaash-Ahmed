@@ -16,6 +16,7 @@ Full-stack developer and IT technician based in the Maldives. I build web applic
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| [AssetDesk](https://github.com/Iyaash-Ahmed/assetdesk) | IT asset management and helpdesk system: hardware register with assignment and maintenance history, ticket workflow, role-based access and reports | C#, ASP.NET Core MVC, EF Core, SQL Server |
 | [AmoxDev](https://github.com/Iyaash-Ahmed/Amoxdev) ([live](https://iyaash-ahmed.github.io/Amoxdev/)) | Developer portfolio with dark/light themes, JSON-driven project data, search, filters and pagination | HTML, CSS, JavaScript |
 | [CreativeConnect](https://github.com/Iyaash-Ahmed/creativeconnect) ([demo](https://iyaash-ahmed.github.io/creativeconnect/)) | Booking website for a photo and video studio, with a password-protected admin dashboard | Node.js, Express, SQLite |
 | [Dhivehi Road-Safety Quiz](https://github.com/Iyaash-Ahmed/dhivehi-quiz) ([live](https://iyaash-ahmed.github.io/dhivehi-quiz/)) | 176-question quiz written entirely in Dhivehi, with full Thaana/RTL layout | HTML, JavaScript |
